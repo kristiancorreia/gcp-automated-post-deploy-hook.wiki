@@ -1,1 +1,1 @@
-If Running cloudbuild - enable its api
+If Running cloudbuild - enable its api (compute engine, service accounts, secrets manager)
